@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Raider of the Void - Matrix Hackathon
+  SvalGuard: Allows app to request exemption from battery optimization.
+  Without this, the OS may put the app to sleep during biometric scan (Alpha Pilot Mint),
+  causing the transaction to fail.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+</manifest>

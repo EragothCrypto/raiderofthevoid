@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb53d646e0f535d4eafd1faa848cd2fd, type: 3}
+  m_Name: X01-KingRaider
+  m_EditorClassIdentifier: Assembly-CSharp::ShipData
+  shipId: kingraider
+  displayName: X01 King Raider
+  shipSprite: {fileID: 21300000, guid: 1d538e15057f9244dbb3a014348eced2, type: 3}
+  unlockCost: 15000
+  bulletPrefab: {fileID: 3860503852392228727, guid: 0d38518e68523b7449401d4f01c36d18, type: 3}
+  fireCooldown: 0.15
+  bulletDamage: 8
+  moveSpeed: 6
+  dashForce: 30
+  dashDuration: 0.1
+  dashCooldown: 0.4
+  rotationSpeed: 12
+  bankAmount: 20
+  maxHealth: 80
+  trailPrefab: {fileID: 0}
+  pulseAmplitude: 0.4
+  pulseFrequency: 6
